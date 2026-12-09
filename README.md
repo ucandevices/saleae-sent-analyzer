@@ -14,6 +14,13 @@ nibble and pause pulse separately.
 - Pause pulses of any length (12–768 ticks).
 - One row per message in the data table, ready for CSV export.
 
+> **Need more? Get the free C++ SENT analyzer.** It reads the SENT channel
+> directly, so you don't need Async Serial. It finds the tick and the number
+> of data nibbles by itself, decodes about three times faster, and can make
+> simulated SENT data for Logic's demo device. Download it for Windows and
+> Linux from
+> [SENTToUSB → Saleae Logic 2 SENT decoders](https://github.com/ucandevices/SENTToUSB#saleae-logic-2-sent-decoders).
+
 ![SENT messages decoded in Logic 2](https://raw.githubusercontent.com/ucandevices/saleae-sent-analyzer/main/images/messages.png)
 
 > **Want to read and send SENT without a logic analyzer?**
