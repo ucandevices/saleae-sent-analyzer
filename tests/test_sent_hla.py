@@ -6,7 +6,7 @@ module, so it is replaced here by a small stub with the same behaviour:
 settings are set on the instance before __init__, times are objects whose
 difference converts to seconds with float().
 
-    python -m pytest tests -q                   # tests
+    python -m pytest tests/test_sent_hla.py -q  # tests
     python tests/test_sent_hla.py [old_SENT.py] # tests + speed benchmark
 """
 
